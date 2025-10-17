@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="global.json" />
+  </Folder>
+  <Project Path="AspireApp1/AspireApp1.ApiService/AspireApp1.ApiService.csproj" />
+  <Project Path="AspireApp1/AspireApp1.AppHost/AspireApp1.AppHost.csproj" />
+  <Project Path="AspireApp1/AspireApp1.ServiceDefaults/AspireApp1.ServiceDefaults.csproj" />
+  <Project Path="AspireApp1/AspireApp1.Web/AspireApp1.Web.csproj" />
+  <Project Path="AspireApp1/AspireApp1.WorkerService/AspireApp1.WorkerService.csproj" />
+  <Project Path="AspireApp1/AspireApp1.WorkerServiceFixed/AspireApp1.WorkerServiceFixed.csproj" />
+</Solution>
